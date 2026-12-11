@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scoops & Dreams | Ice Cream Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="trail"></div>
+
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+
+  <nav>
+    <a class="logo" href="index.html">Scoops<span>&</span>Dreams</a>
+    <ul class="nav-links">
+      <li><a class="active" href="index.html">Home</a></li>
+      <li><a href="#flavors">Flavors</a></li>
+      <li><a href="#specials">Specials</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#cta">Locations</a></li>
+    </ul>
+    <button class="nav-btn" type="button">Order Now</button>
+  </nav>
+
+  <section class="hero">
+    <div class="scoop-container" id="scoopContainer"></div>
+    <div class="hero-showcase" aria-hidden="true">
+      <div class="hero-product">
+        <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=900&q=80" alt="">
+      </div>
+    </div>
+    <div class="hero-content">
+      <div class="badge">✦ Handcrafted since 1987 ✦</div>
+      <h1>Every scoop is<br><em>pure joy</em></h1>
+      <p class="hero-sub">Indulge in nature's finest ingredients, churned slowly to creamy perfection. Your happiest moments, served one scoop at a time.</p>
+      <div class="hero-btns">
+        <a class="btn-primary" href="flavours.html">Explore Flavors</a>
+        <a class="btn-outline" href="#about">Our Story</a>
+        <a class="btn-outline" href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-section">
+    <div class="marquee-track" id="marquee">
+      <span class="marquee-item">Strawberry Dream</span><span class="marquee-dot">✦</span>
+      <span class="marquee-item">Choco Fudge Swirl</span><span class="marquee-dot">✦</span>
+      <span class="marquee-item">Mint Bliss</span><span class="marquee-dot">✦</span>
+      <span class="marquee-item">Mango Sorbet</span><span class="marquee-dot">✦</span>
+      <span class="marquee-item">Vanilla Bean</span><span class="marquee-dot">✦</span>
+      <span class="marquee-item">Blueberry Cheesecake</span><span class="marquee-dot">✦</span>
+      <span class="marquee-item">Salted Caramel</span><span class="marquee-dot">✦</span>
+      <span class="marquee-item">Pistachio Rose</span><span class="marquee-dot">✦</span>
+      <span class="marquee-item">Strawberry Dream</span><span class="marquee-dot">✦</span>
+      <span class="marquee-item">Choco Fudge Swirl</span><span class="marquee-dot">✦</span>
+      <span class="marquee-item">Mint Bliss</span><span class="marquee-dot">✦</span>
+      <span class="marquee-item">Mango Sorbet</span><span class="marquee-dot">✦</span>
+      <span class="marquee-item">Vanilla Bean</span><span class="marquee-dot">✦</span>
+      <span class="marquee-item">Blueberry Cheesecake</span><span class="marquee-dot">✦</span>
+      <span class="marquee-item">Salted Caramel</span><span class="marquee-dot">✦</span>
+      <span class="marquee-item">Pistachio Rose</span><span class="marquee-dot">✦</span>
+    </div>
+  </div>
+
+  <section class="scoop-highlights" aria-label="Scoops and Dreams highlights">
+    <div class="highlight-card">
+      <span class="highlight-icon">80+</span>
+      <div>
+        <h3>Flavours</h3>
+        <p>Classic, fruit, chocolate, premium, and seasonal scoops.</p>
+      </div>
+    </div>
+    <div class="highlight-card highlight-mix">
+      <span class="highlight-icon">Mix</span>
+      <div>
+        <h3>Custom Toppings</h3>
+        <p>Choose your cup or cone, then add syrup, nuts, or sprinkles.</p>
+      </div>
+    </div>
+    <div class="highlight-card">
+      <span class="highlight-icon">10m</span>
+      <div>
+        <h3>Fresh Serve</h3>
+        <p>Churned daily and packed fast for pickup or delivery.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="flavors" id="flavors">
+    <a class="section-label collection-link reveal" href="flavours.html">Our Collection</a>
+    <h2 class="section-title reveal delay-1">Flavors made with love</h2>
+    <div class="flavors-grid">
+      <div class="flavor-card strawberry reveal">
+        <span class="scoop-emoji">🍓</span>
+        <div class="flavor-name">Strawberry Dream</div>
+        <div class="flavor-desc">Sun-ripened strawberries blended into velvety cream with real fruit pieces.</div>
+        <div class="flavor-price">₹120 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('I want to add Strawberry Dream to my order!')">+ Add to cart</button>
+      </div>
+      <div class="flavor-card mint reveal delay-1">
+        <span class="scoop-emoji">🌿</span>
+        <div class="flavor-name">Mint Chip Bliss</div>
+        <div class="flavor-desc">Fresh garden mint swirled with rich dark chocolate chips. Refreshingly perfect.</div>
+        <div class="flavor-price">₹130 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('Add Mint Chip Bliss to my cart')">+ Add to cart</button>
+      </div>
+      <div class="flavor-card choco reveal delay-2">
+        <span class="scoop-emoji">🍫</span>
+        <div class="flavor-name">Dark Choco Fudge</div>
+        <div class="flavor-desc">70% cacao intensity swirled with warm fudge ribbons. For the serious lover.</div>
+        <div class="flavor-price">₹140 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('Add Dark Choco Fudge to cart')">+ Add to cart</button>
+      </div>
+      <div class="flavor-card vanilla reveal delay-3">
+        <span class="scoop-emoji">🌼</span>
+        <div class="flavor-name">Madagascar Vanilla</div>
+        <div class="flavor-desc">Pure Madagascar bean extract churned into the creamiest vanilla you will taste.</div>
+        <div class="flavor-price">₹110 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('Add Madagascar Vanilla to my order')">+ Add to cart</button>
+      </div>
+      <div class="flavor-card blueberry reveal">
+        <span class="scoop-emoji">🫐</span>
+        <div class="flavor-name">Blueberry Cheesecake</div>
+        <div class="flavor-desc">Tangy cheesecake base loaded with wild blueberry compote and graham crumbles.</div>
+        <div class="flavor-price">₹150 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('I want Blueberry Cheesecake!')">+ Add to cart</button>
+      </div>
+      <div class="flavor-card reveal delay-1">
+        <span class="scoop-emoji">🥭</span>
+        <div class="flavor-name">Mango Lassi Swirl</div>
+        <div class="flavor-desc">Alphonso mango puree twisted with a hint of cardamom and rosy cream.</div>
+        <div class="flavor-price">₹125 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('Add Mango Lassi Swirl please!')">+ Add to cart</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-visual">
+        <div class="ring ring1"></div>
+        <div class="ring ring2"></div>
+        <div class="ring ring3"></div>
+        <div class="waffle-circle">🍦</div>
+      </div>
+      <div>
+        <p class="about-label">Our story</p>
+        <h2>Made slow.<br>Served with soul.</h2>
+        <p>Every batch at Scoops & Dreams is crafted the old-fashioned way, in small batches, with premium ingredients sourced from local farms and global artisans.</p>
+        <p>No shortcuts. No artificial colors. Just honest, joyful ice cream that tastes like a memory you want to keep forever.</p>
+        <div class="stats">
+          <div><span class="stat-num">37</span><span class="stat-label">Years of joy</span></div>
+          <div><span class="stat-num">80+</span><span class="stat-label">Unique flavors</span></div>
+          <div><span class="stat-num">2M+</span><span class="stat-label">Happy scoops</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="specials" id="specials">
+    <p class="section-label reveal">Limited Edition</p>
+    <h2 class="section-title reveal delay-1">This season's specials</h2>
+    <div class="specials-grid">
+      <div class="special-card reveal">
+        <div class="special-bg sp1"></div>
+        <div class="special-overlay"></div>
+        <div class="special-content">
+          <span class="special-tag">Summer Special</span>
+          <div class="special-name">Rose Lychee Sorbet</div>
+          <div class="special-sub">Floral, chilled, irresistible.</div>
+        </div>
+      </div>
+      <div class="special-card reveal delay-1">
+        <div class="special-bg sp2"></div>
+        <div class="special-overlay"></div>
+        <div class="special-content">
+          <span class="special-tag">Chef's Pick</span>
+          <div class="special-name">Matcha White Truffle</div>
+          <div class="special-sub">Earthy meets creamy elegance.</div>
+        </div>
+      </div>
+      <div class="special-card reveal delay-2">
+        <div class="special-bg sp3"></div>
+        <div class="special-overlay"></div>
+        <div class="special-content">
+          <span class="special-tag">Fan Favourite</span>
+          <div class="special-name">Taro & Coconut Dream</div>
+          <div class="special-sub">Tropical soul in every spoon.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <p class="section-label reveal">Sweet Words</p>
+    <h2 class="section-title reveal delay-1">What our fans say</h2>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"The Blueberry Cheesecake scoop was the best thing I've eaten all year. Creamy, tangy, and absolutely perfect!"</p>
+        <div class="testi-author">
+          <div class="avatar av1">PR</div>
+          <div><div class="author-name">Priya Ramesh</div><div class="author-loc">Chennai, TN</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal delay-1">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"My kids drag me here every single weekend. The Mint Chip is divine and the waffle cones are made fresh on-spot!"</p>
+        <div class="testi-author">
+          <div class="avatar av2">AK</div>
+          <div><div class="author-name">Arjun Kumar</div><div class="author-loc">Coimbatore, TN</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal delay-2">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"Mango Lassi Swirl is a genius creation. It's like dessert and a drink in one. Will keep coming back forever!"</p>
+        <div class="testi-author">
+          <div class="avatar av3">SN</div>
+          <div><div class="author-name">Sneha Nair</div><div class="author-loc">Tirunelveli, TN</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="cta">
+    <div class="cta-bg"></div>
+    <h2 class="reveal">Get <em>sweet deals</em> first</h2>
+    <p class="reveal delay-1">Join our scooper club for exclusive flavors, early access & birthday treats.</p>
+    <div class="cta-form reveal delay-2">
+      <input class="cta-input" type="email" placeholder="your@email.com" aria-label="Email address">
+      <button class="btn-primary" type="button">Join the Club</button>
+    </div>
+    <p class="cta-success" role="status" aria-live="polite"></p>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Scoops<span>&</span>Dreams</div>
+        <p>Small-batch ice cream made with honest ingredients, joyful flavours, and fresh waffle cones every day.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="index.html#flavors">Flavors</a>
+        <a href="index.html#specials">Specials</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#cta">Locations</a>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <p>Chennai · Coimbatore · Tirunelveli</p>
+        <p>Open daily: 10:00 AM - 10:30 PM</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>hello@scoopsdreams.com</p>
+        <p>+91 98765 43210</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Made with <span>♥</span> and a lot of cream · © 2025 Scoops & Dreams</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

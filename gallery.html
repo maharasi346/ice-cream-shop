@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Scoops & Dreams</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="trail"></div>
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+
+  <nav>
+    <a class="logo" href="index.html">Scoops<span>&</span>Dreams</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#flavors">Flavors</a></li>
+      <li><a href="index.html#specials">Specials</a></li>
+      <li><a class="active" href="gallery.html">Gallery</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#cta">Locations</a></li>
+    </ul>
+    <button class="nav-btn" type="button">Order Now</button>
+  </nav>
+
+  <section class="page-hero gallery-hero">
+    <div class="hero-content">
+      <h1>Ice cream picture wall</h1>
+    </div>
+  </section>
+
+  <section class="gallery-section">
+    <div class="gallery-filters reveal" aria-label="Filter gallery images">
+      <button class="gallery-filter active" type="button" data-gallery-filter="all">All</button>
+      <button class="gallery-filter" type="button" data-gallery-filter="fruit">Fruit</button>
+      <button class="gallery-filter" type="button" data-gallery-filter="chocolate">Chocolate</button>
+      <button class="gallery-filter" type="button" data-gallery-filter="classic">Classic</button>
+      <button class="gallery-filter" type="button" data-gallery-filter="premium">Premium</button>
+    </div>
+    <div class="gallery-grid">
+      <figure class="gallery-card reveal" data-gallery-category="fruit">
+        <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=900&q=80" alt="Strawberry Dream ice cream">
+        <figcaption>Strawberry Dream</figcaption>
+      </figure>
+      <figure class="gallery-card reveal delay-1" data-gallery-category="classic">
+        <img src="https://images.unsplash.com/photo-1592864042311-a3babede6944?auto=format&fit=crop&w=900&q=80" alt="Mint Chip Bliss ice cream">
+        <figcaption>Mint Chip Bliss</figcaption>
+      </figure>
+      <figure class="gallery-card reveal delay-2" data-gallery-category="chocolate">
+        <img src="https://images.unsplash.com/photo-1618923850107-d1a234d7a73a?auto=format&fit=crop&w=900&q=80" alt="Dark Choco Fudge ice cream">
+        <figcaption>Dark Choco Fudge</figcaption>
+      </figure>
+      <figure class="gallery-card reveal delay-3" data-gallery-category="classic">
+        <img src="https://images.unsplash.com/photo-1563911031973-b8a624fe1bb2?auto=format&fit=crop&w=900&q=80" alt="Madagascar Vanilla ice cream">
+        <figcaption>Madagascar Vanilla</figcaption>
+      </figure>
+      <figure class="gallery-card reveal" data-gallery-category="fruit premium">
+        <img src="https://images.unsplash.com/photo-1684135347630-82c37ed5c7b8?auto=format&fit=crop&w=900&q=80" alt="Blueberry Cheesecake ice cream">
+        <figcaption>Blueberry Cheesecake</figcaption>
+      </figure>
+      <figure class="gallery-card reveal delay-1" data-gallery-category="fruit">
+        <img src="https://images.unsplash.com/photo-1591677445539-840cc64705f3?auto=format&fit=crop&w=900&q=80" alt="Mango Lassi Swirl ice cream">
+        <figcaption>Mango Lassi Swirl</figcaption>
+      </figure>
+      <figure class="gallery-card reveal delay-2" data-gallery-category="chocolate premium">
+        <img src="https://images.unsplash.com/photo-1642646669923-074199898e3c?auto=format&fit=crop&w=900&q=80" alt="Cookies and Cream ice cream">
+        <figcaption>Cookies & Cream</figcaption>
+      </figure>
+      <figure class="gallery-card reveal delay-3" data-gallery-category="classic">
+        <img src="https://images.unsplash.com/photo-1558586538-5d88218be34c?auto=format&fit=crop&w=900&q=80" alt="Salted Caramel ice cream">
+        <figcaption>Salted Caramel</figcaption>
+      </figure>
+      <figure class="gallery-card reveal" data-gallery-category="classic premium">
+        <img src="https://images.unsplash.com/photo-1603736029103-dafad0eb0906?auto=format&fit=crop&w=900&q=80" alt="Pistachio Rose ice cream">
+        <figcaption>Pistachio Rose</figcaption>
+      </figure>
+      <figure class="gallery-card reveal delay-1" data-gallery-category="fruit">
+        <img src="https://images.unsplash.com/photo-1572837663132-76c0ccd9cb6f?auto=format&fit=crop&w=900&q=80" alt="Watermelon Cooler sorbet">
+        <figcaption>Watermelon Cooler</figcaption>
+      </figure>
+      <figure class="gallery-card reveal delay-2" data-gallery-category="chocolate">
+        <img src="https://images.unsplash.com/photo-1618923850107-d1a234d7a73a?auto=format&fit=crop&w=900&q=80" alt="Mocha Brownie ice cream">
+        <figcaption>Mocha Brownie</figcaption>
+      </figure>
+      <figure class="gallery-card reveal delay-3" data-gallery-category="premium">
+        <img src="https://images.unsplash.com/photo-1495121482123-ea92d0a1df0d?auto=format&fit=crop&w=900&q=80" alt="Taro Coconut Dream ice cream">
+        <figcaption>Taro Coconut Dream</figcaption>
+      </figure>
+    </div>
+    <button class="gallery-more" type="button">Load More</button>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Scoops<span>&</span>Dreams</div>
+        <p>Small-batch ice cream made with honest ingredients, joyful flavours, and fresh waffle cones every day.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="index.html#flavors">Flavors</a>
+        <a href="index.html#specials">Specials</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#cta">Locations</a>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <p>Chennai · Coimbatore · Tirunelveli</p>
+        <p>Open daily: 10:00 AM - 10:30 PM</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>hello@scoopsdreams.com</p>
+        <p>+91 98765 43210</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Made with <span>♥</span> and a lot of cream · © 2025 Scoops & Dreams</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

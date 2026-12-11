@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Collection | Scoops & Dreams</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="trail"></div>
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+
+  <nav>
+    <a class="logo" href="index.html">Scoops<span>&</span>Dreams</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#flavors">Flavors</a></li>
+      <li><a href="index.html#specials">Specials</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#cta">Locations</a></li>
+    </ul>
+    <button class="nav-btn" type="button">Order Now</button>
+  </nav>
+
+  <section class="page-hero collection-hero">
+    <div class="hero-content">
+      <a class="back-btn" href="index.html">Back</a>
+      <div class="badge">✦ Our Collection ✦</div>
+      <h1>Store collection<br><em>with filters</em></h1>
+      <p class="hero-sub">Explore every scoop in the shop and filter by fruit, chocolate, classic, premium, or seasonal flavours.</p>
+    </div>
+  </section>
+
+  <section class="flavors">
+    <p class="section-label reveal">Our Collection</p>
+    <h2 class="section-title reveal delay-1">All ice cream flavours</h2>
+    <div class="flavor-filters reveal delay-2" aria-label="Filter ice cream collection">
+      <button class="filter-btn active" type="button" data-filter="all">All</button>
+      <button class="filter-btn" type="button" data-filter="fruit">Fruit</button>
+      <button class="filter-btn" type="button" data-filter="chocolate">Chocolate</button>
+      <button class="filter-btn" type="button" data-filter="classic">Classic</button>
+      <button class="filter-btn" type="button" data-filter="premium">Premium</button>
+      <button class="filter-btn" type="button" data-filter="seasonal">Seasonal</button>
+    </div>
+    <div class="flavors-grid">
+      <div class="flavor-card strawberry reveal" data-category="fruit">
+        <span class="scoop-emoji">🍓</span>
+        <div class="flavor-name">Strawberry Dream</div>
+        <div class="flavor-desc">Sun-ripened strawberries blended into velvety cream with real fruit pieces.</div>
+        <div class="flavor-price">₹120 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('I want to add Strawberry Dream to my order!')">+ Add to cart</button>
+      </div>
+      <div class="flavor-card mint reveal delay-1" data-category="classic">
+        <span class="scoop-emoji">🌿</span>
+        <div class="flavor-name">Mint Chip Bliss</div>
+        <div class="flavor-desc">Fresh garden mint swirled with rich dark chocolate chips. Refreshingly perfect.</div>
+        <div class="flavor-price">₹130 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('Add Mint Chip Bliss to my cart')">+ Add to cart</button>
+      </div>
+      <div class="flavor-card choco reveal delay-2" data-category="chocolate">
+        <span class="scoop-emoji">🍫</span>
+        <div class="flavor-name">Dark Choco Fudge</div>
+        <div class="flavor-desc">70% cacao intensity swirled with warm fudge ribbons. For the serious lover.</div>
+        <div class="flavor-price">₹140 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('Add Dark Choco Fudge to cart')">+ Add to cart</button>
+      </div>
+      <div class="flavor-card vanilla reveal delay-3" data-category="classic">
+        <span class="scoop-emoji">🌼</span>
+        <div class="flavor-name">Madagascar Vanilla</div>
+        <div class="flavor-desc">Pure Madagascar bean extract churned into the creamiest vanilla you will taste.</div>
+        <div class="flavor-price">₹110 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('Add Madagascar Vanilla to my order')">+ Add to cart</button>
+      </div>
+      <div class="flavor-card blueberry reveal" data-category="premium fruit">
+        <span class="scoop-emoji">🫐</span>
+        <div class="flavor-name">Blueberry Cheesecake</div>
+        <div class="flavor-desc">Tangy cheesecake base loaded with wild blueberry compote and graham crumbles.</div>
+        <div class="flavor-price">₹150 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('I want Blueberry Cheesecake!')">+ Add to cart</button>
+      </div>
+      <div class="flavor-card reveal delay-1" data-category="fruit seasonal">
+        <span class="scoop-emoji">🥭</span>
+        <div class="flavor-name">Mango Lassi Swirl</div>
+        <div class="flavor-desc">Alphonso mango puree twisted with a hint of cardamom and rosy cream.</div>
+        <div class="flavor-price">₹125 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('Add Mango Lassi Swirl please!')">+ Add to cart</button>
+      </div>
+      <div class="flavor-card choco reveal delay-2" data-category="chocolate premium">
+        <span class="scoop-emoji">🍪</span>
+        <div class="flavor-name">Cookies & Cream</div>
+        <div class="flavor-desc">Vanilla cream folded with crunchy chocolate cookie chunks in every bite.</div>
+        <div class="flavor-price">₹135 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('Add Cookies and Cream to my order')">+ Add to cart</button>
+      </div>
+      <div class="flavor-card vanilla reveal delay-3" data-category="classic">
+        <span class="scoop-emoji">🍯</span>
+        <div class="flavor-name">Salted Caramel</div>
+        <div class="flavor-desc">Slow-cooked caramel with a tiny salt sparkle and silky vanilla cream.</div>
+        <div class="flavor-price">₹145 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('Add Salted Caramel to my order')">+ Add to cart</button>
+      </div>
+      <div class="flavor-card mint reveal" data-category="premium classic">
+        <span class="scoop-emoji">🥜</span>
+        <div class="flavor-name">Pistachio Rose</div>
+        <div class="flavor-desc">Roasted pistachios blended with soft rose notes and creamy richness.</div>
+        <div class="flavor-price">₹155 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('Add Pistachio Rose to my order')">+ Add to cart</button>
+      </div>
+      <div class="flavor-card strawberry reveal delay-1" data-category="seasonal fruit">
+        <span class="scoop-emoji">🍉</span>
+        <div class="flavor-name">Watermelon Cooler</div>
+        <div class="flavor-desc">A bright summer sorbet made with juicy watermelon and a citrus finish.</div>
+        <div class="flavor-price">₹115 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('Add Watermelon Cooler to my order')">+ Add to cart</button>
+      </div>
+      <div class="flavor-card choco reveal delay-2" data-category="chocolate">
+        <span class="scoop-emoji">☕</span>
+        <div class="flavor-name">Mocha Brownie</div>
+        <div class="flavor-desc">Coffee cream swirled with brownie bites and ribbons of chocolate fudge.</div>
+        <div class="flavor-price">₹150 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('Add Mocha Brownie to my order')">+ Add to cart</button>
+      </div>
+      <div class="flavor-card blueberry reveal delay-3" data-category="seasonal premium">
+        <span class="scoop-emoji">🥥</span>
+        <div class="flavor-name">Taro Coconut Dream</div>
+        <div class="flavor-desc">Nutty taro and coconut cream churned into a soft tropical scoop.</div>
+        <div class="flavor-price">₹160 / scoop</div>
+        <button class="add-btn" type="button" onclick="sendPrompt('Add Taro Coconut Dream to my order')">+ Add to cart</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Scoops<span>&</span>Dreams</div>
+        <p>Small-batch ice cream made with honest ingredients, joyful flavours, and fresh waffle cones every day.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="index.html#flavors">Flavors</a>
+        <a href="index.html#specials">Specials</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#cta">Locations</a>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <p>Chennai · Coimbatore · Tirunelveli</p>
+        <p>Open daily: 10:00 AM - 10:30 PM</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>hello@scoopsdreams.com</p>
+        <p>+91 98765 43210</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Made with <span>♥</span> and a lot of cream · © 2025 Scoops & Dreams</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

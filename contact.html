@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Scoops & Dreams</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="trail"></div>
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+
+  <nav>
+    <a class="logo" href="index.html">Scoops<span>&</span>Dreams</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#flavors">Flavors</a></li>
+      <li><a href="index.html#specials">Specials</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#cta">Locations</a></li>
+    </ul>
+    <button class="nav-btn" type="button">Order Now</button>
+  </nav>
+
+  <section class="page-hero contact-hero">
+    <div class="hero-content">
+      <a class="back-btn" href="index.html">Back Home</a>
+      <p class="section-label">Contact Us</p>
+      <h1>Contact Scoops & Dreams</h1>
+    </div>
+  </section>
+
+  <main class="contact-page-section">
+    <section class="contact-layout">
+      <form class="contact-form" aria-label="Contact form">
+        <h2>Contact Form</h2>
+        <div class="form-grid">
+          <input class="cta-input" name="name" type="text" placeholder="Full name" required>
+          <input class="cta-input" name="phone" type="tel" placeholder="Phone number" required>
+          <input class="cta-input" name="email" type="email" placeholder="Email address" required>
+          <select class="cta-input" name="requestType" required>
+            <option value="">Request type</option>
+            <option>Store visit</option>
+            <option>Birthday party</option>
+            <option>Bulk order</option>
+            <option>Home delivery</option>
+            <option>Feedback</option>
+          </select>
+          <select class="cta-input" name="branch" required>
+            <option value="">Preferred branch</option>
+            <option>Anna Nagar, Chennai</option>
+            <option>Coimbatore</option>
+            <option>Tirunelveli</option>
+          </select>
+          <input class="cta-input" name="date" type="date" aria-label="Preferred date">
+          <input class="cta-input" name="time" type="time" aria-label="Preferred time">
+          <input class="cta-input" name="guests" type="number" min="1" placeholder="People / quantity">
+          <input class="cta-input" name="flavour" type="text" placeholder="Preferred flavour">
+          <input class="cta-input" name="budget" type="text" placeholder="Budget range">
+        </div>
+        <input class="cta-input full-field" name="address" type="text" placeholder="Delivery address / landmark">
+        <textarea name="message" placeholder="Message, order details, toppings, or special instructions" required></textarea>
+        <button class="btn-primary" type="submit">Send Message</button>
+
+        <div class="contact-reach">
+          <a class="reach-card" href="tel:+919876543210">
+            <span class="reach-icon phone-icon" aria-hidden="true">&#9742;</span>
+            <div>
+              <h3>Call Now</h3>
+              <p>+91 98765 43210</p>
+            </div>
+          </a>
+          <a class="reach-card" href="https://wa.me/919876543210?text=Hi%20Scoops%20%26%20Dreams%21%20I%20want%20to%20order%20ice%20cream." target="_blank" rel="noopener noreferrer">
+            <span class="reach-icon whatsapp-icon" aria-hidden="true">WA</span>
+            <div>
+              <h3>WhatsApp</h3>
+              <p>Text us quickly</p>
+            </div>
+          </a>
+        </div>
+      </form>
+
+      <aside class="store-map-card">
+        <div class="store-info">
+          <span class="contact-kicker">Store Location</span>
+          <h2>Scoops & Dreams, Anna Nagar</h2>
+          <p>No. 18, 2nd Avenue, Anna Nagar, Chennai, Tamil Nadu 600040</p>
+          <p>Open daily: 10:00 AM - 10:30 PM</p>
+        </div>
+        <iframe
+          title="Scoops and Dreams store location map"
+          src="https://www.google.com/maps?q=Anna%20Nagar%20Chennai%20Tamil%20Nadu&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </aside>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Scoops<span>&</span>Dreams</div>
+        <p>Small-batch ice cream made with honest ingredients, joyful flavours, and fresh waffle cones every day.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="index.html#flavors">Flavors</a>
+        <a href="index.html#specials">Specials</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#cta">Locations</a>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <p>Chennai · Coimbatore · Tirunelveli</p>
+        <p>Open daily: 10:00 AM - 10:30 PM</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>hello@scoopsdreams.com</p>
+        <p>+91 98765 43210</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Made with <span>♥</span> and a lot of cream · © 2025 Scoops & Dreams</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
